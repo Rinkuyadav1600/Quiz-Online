@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "906927033659",
+    "project_id": "quiz-online-62c61",
+    "storage_bucket": "quiz-online-62c61.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:906927033659:android:7a3c97abcc84c3e9f0fb1e",
+        "android_client_info": {
+          "package_name": "com.light.quizonline"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQRA9LYN1QVuof3_QOAZYIFqn7dyCedQA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
